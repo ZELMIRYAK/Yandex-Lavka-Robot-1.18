@@ -1,0 +1,1 @@
+# Yandex-Lavka-Robot-1.18
